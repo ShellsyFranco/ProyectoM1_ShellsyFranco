@@ -8,10 +8,16 @@
 </head>
 <body>
     
-    <header class="Encabezado">
-    <h1>Colorfly Studio</h1>
-    <p>Generador de paletas profesionales para grandes proyectos</p>
-    </header>
+<!-- ENCABEZADO -->
+
+
+     <header class="Encabezado">
+            <h1>Colorfly Studio</h1>
+            <p class="hero-subtitle">Generador de paletas profesionales para grandes proyectos</p>
+     </header>
+ 
+
+<!--CONTENIDO PRINCIPAL-->
 
 <main> 
     <section class="controles"> 
@@ -35,7 +41,7 @@
         </p>
 
         <p class="campo">
-            <label for="regla-cromática">Regla Cromática</label>
+            <label for="regla-cromatica">Regla Cromática</label>
             <select id="regla-cromática">
                 <option value="monocromatica">Monocromática</option>
                 <option value="random">Random</option>
@@ -47,6 +53,7 @@
         <button type="button" id="btn-generar" class="btn-principal">Generar</button>
     </section>
 
+
     <section class="zona-central">
         <section id="imagen-fondo" class="contenedor-circulo">
             <img src="img/imagen-fondo.jpg" alt="Imagen de fondo">
@@ -57,6 +64,9 @@
         <ul id="contenedor-paleta" class="lista-paleta"></ul>
     </section>
 
+<!--COLORES BASE-->
+
+
     <section class="seccion-base">
         <h2>Colores de soporte o acromáticos </h2>
         <p class="descripcion-seccion">Blanco y Negro esenciales para contraste y lectura en identidad visual.</p>
@@ -64,12 +74,16 @@
     </section>
 </main>
 
+
+<!--PIE DE PÁGINA-->
+
+
 <footer class="pie-pagina">
     <p>Colorfly Studio | Herramienta de apoyo para equipos de branding - By Shellsy Franco</p>
 </footer>
 
 
-    
+    <script src="app.js"></script>
 
 </body>
 </html>

@@ -1,0 +1,56 @@
+/* VARIABLES GENERALES */
+
+:root {
+    --color-fondo-principal: #000000;
+    --color-texto-principal: #ffffff;
+    --color-subtitle:#ffae00;   
+}
+
+/* CONFIG. BASE */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 100%;
+}
+
+body {
+    font-family: Intel, Arial, Roboto, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: var(--color-fondo-principal);
+    color: #ffffff;
+    text-align: left;
+}
+
+/* ENCABEZADO */
+
+header {
+    padding: 2rem;
+}
+
+.hero-subtitle {
+    max-width: 60ch;
+    margin: 0.75rem auto 0;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    color: var(--color-subtitle);
+    letter-spacing: 0.02em;
+}
+
+
+/* CONTENIDO PRINCIPAL */
+
+main {
+    width: 75%;
+    max-width:1080px ;
+    margin: auto;
+}
+
+
+/* PIE DE PÁGINA */
+
+footer {
+    padding: 1.5rem 2rem;
+}
