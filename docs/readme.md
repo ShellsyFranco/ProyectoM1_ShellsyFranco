@@ -1,6 +1,6 @@
 # Colorfly Studio
 
-Aplicación web interactiva desarrollada con **HTML5**, **CSS3** y **JavaScript vainilla** como Proyecto Integrador del Módulo 1. Permite generar paletas de colores según tamaño, formato y regla cromática, visualizar los colores acromáticos de soporte (blanco y negro) y copiar los códigos al portapapeles.
+Aplicación web interactiva desarrollada con **HTML**, **CSS** y **JavaScript** como Proyecto Integrador del Módulo 1. Permite generar paletas de colores según tamaño, formato y regla cromática, visualizar los colores acromáticos de soporte (blanco y negro) y copiar los códigos al portapapeles.
 
 ## Demo en vivo
 
