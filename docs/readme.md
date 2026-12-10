@@ -88,7 +88,7 @@ ProyectoM1_ShellsyFranco/
 
 ## Uso de inteligencia artificial
 
-El detalle de los apoyos y revisiones realizadas con IA se encuentra en [docs/uso-de-ia.md](docs/uso-de-ia.md).
+El detalle de los apoyos y revisiones realizadas con IA se encuentra en [docs/uso-de-ia.md](docs/Uso-de-IA-Colorfly-Studio.md).  
 
 ---
 
