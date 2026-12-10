@@ -5,7 +5,7 @@ Aplicación web interactiva desarrollada con **HTML5**, **CSS3** y **JavaScript 
 ## Demo en vivo
 
 - **GitHub Pages:** [Ver demo de Colorfly Studio]
-- https://shellsyfranco.github.io/ProyectoM1_ShellsyFranco/
+- (https://shellsyfranco.github.io/ProyectoM1_ShellsyFranco/)
 
 ---
 
