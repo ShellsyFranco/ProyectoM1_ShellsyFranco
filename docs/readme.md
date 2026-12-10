@@ -22,8 +22,8 @@ Aplicación web interactiva desarrollada con **HTML**, **CSS** y **JavaScript** 
 
 ## Tecnologías utilizadas
 
-- **HTML5:** estructura de la página y formularios/controles.
-- **CSS3:** variables en `:root`, Flexbox, foco visible y adaptación *responsive* en pantallas pequeñas.
+- **HTML:** estructura de la página y formularios/controles.
+- **CSS:** variables en `:root`, Flexbox, foco visible y adaptación *responsive* en pantallas pequeñas.
 - **JavaScript:** generación de valores y combinaciones cromáticas, manipulación del DOM, eventos de clic y copiado al portapapeles.
 - **Git, GitHub y GitHub Pages:** control de versiones, historial de commits y publicación del sitio estático.
 
@@ -34,11 +34,15 @@ Aplicación web interactiva desarrollada con **HTML**, **CSS** y **JavaScript** 
 ```text
 ProyectoM1_ShellsyFranco/
 ├── index.html
-├── app.js
+├── js
+│   └──app.js
 ├── css/
 │   └── styles.css
+├── img/
+│   └── imagen-fondo.jpg
 ├── docs/
-│   ├── uso-de-ia.md
+│   ├── Uso de IA - Colorfly Studio.md
+│   ├── Uso de IA - Colorfly Studio.pdf
 │   └── capturas/
 │       ├── vista-principal.MPEG-4
 │       ├── paleta-generada.png
