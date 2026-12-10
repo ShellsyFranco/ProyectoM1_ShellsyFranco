@@ -6,11 +6,6 @@ Aplicación web interactiva desarrollada con **HTML5**, **CSS3** y **JavaScript 
 
 - **GitHub Pages:** [Ver demo de Colorfly Studio](https://shellsyfranco.github.io/ProyectoM1_ShellsyFranco/)
 
-### Capturas del flujo principal
-
-![Vista principal de la aplicación](docs/capturas/vista-principal.MPEG-4)
-![Paleta generada](docs/capturas/paleta-generada.png)
-![Copiado de color y guardado de paleta](docs/capturas/copiado-guardar.mov)
 
 ---
 
@@ -46,9 +41,9 @@ ProyectoM1_ShellsyFranco/
 ├── docs/
 │   ├── uso-de-ia.md
 │   └── capturas/
-│       ├── vista-principal.png
+│       ├── vista-principal.MPEG-4
 │       ├── paleta-generada.png
-│       └── copiado-guardar.png
+│       └── copiado-guardar.mov
 └── README.md
 ```
 
