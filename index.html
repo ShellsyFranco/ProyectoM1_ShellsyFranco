@@ -1,89 +1,86 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Colorfly Studio</title>
-    <link rel="stylesheet" href="./css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colorfly Studio</title>
+  <link rel="stylesheet" href="./css/styles.css">
 </head>
 <body>
-    
-<!-- ENCABEZADO -->
 
 
-     <header class="Encabezado">
-            <h1>Colorfly Studio</h1>
-            <p class="hero-subtitle">Generador de paletas profesionales para grandes proyectos</p>
-     </header>
- 
+  <!-- ENCABEZADO -->
 
-<!--CONTENIDO PRINCIPAL-->
+  <header class="encabezado">
+    <h1>Colorfly Studio</h1>
+    <p class="hero-subtitle">Generador de paletas profesionales para grandes proyectos</p>
+  </header>
 
-<main> 
-    <section class="controles"> 
-        <p class="campo">
-            <label for="tamano-paleta">Tamaño de paleta</label>
-            <select id="tamano-paleta">
-                <option value="3">3 colores</option>
-                <option value="6">6 colores</option>
-                <option value="8">8 colores</option>
-                <option value="9">9 colores</option>
-            </select>
-        </p>
 
-        <p class="campo">
-            <label for="formato-codigo">Formato de color</label>
-            <select id="formato-codigo">
-                <option value="hex">HEX</option>
-                <option value="rgb">RGB</option>
-                <option value="hsl">HSL</option>
-            </select>
-        </p>
+  <!-- CONTENIDO PRINCIPAL -->
 
-        <p class="campo">
-            <label for="regla-cromatica">Regla Cromática</label>
-            <select id="regla-cromática">
-                <option value="monocromatica">Monocromática</option>
-                <option value="random">Random</option>
-                <option value="complementaria">Complementaria</option>
-                <option value="analoga">Análoga</option>
-            </select>
-        </p>
+  <main>
+    <section class="controles">
+      <p class="campo">
+        <label for="tamano-paleta">Tamaño de paleta</label>
+        <select id="tamano-paleta">
+          <option value="3">3 colores</option>
+          <option value="6">6 colores</option>
+          <option value="8">8 colores</option>
+          <option value="9">9 colores</option>
+        </select>
+      </p>
 
-        <button type="button" id="btn-generar" class="btn-principal">Generar</button>
+      <p class="campo">
+        <label for="formato-codigo">Formato de color</label>
+        <select id="formato-codigo">
+          <option value="hex">HEX</option>
+          <option value="rgb">RGB</option>
+          <option value="hsl">HSL</option>
+        </select>
+      </p>
+
+      <p class="campo">
+        <label for="regla-cromatica">Regla Cromática</label>
+        <select id="regla-cromatica">
+          <option value="monocromatica">Monocromática</option>
+          <option value="random">Random</option>
+          <option value="complementaria">Complementaria</option>
+          <option value="analoga">Análoga</option>
+        </select>
+      </p>
+
+      <button type="button" id="btn-generar" class="btn-principal">Generar</button>
+      <button type="button" id="btn-guardar" class="btn-principal">Guardar paleta</button>
     </section>
 
+    <p id="mensaje-feedback" class="microfeedback"></p>
 
     <section class="zona-central">
-        <section id="imagen-fondo" class="contenedor-circulo">
-            <img src="img/imagen-fondo.jpg" alt="Imagen de fondo">
+      <section id="imagen-fondo" class="contenedor-circulo">
+        <p class="texto-circulo">Selecciona tus opciones y genera la paleta</p>
+      </section>
 
-            <p class="texto-circulo">Selecciona tus opciones y genera la paleta</p>
-        </section>
-
-        <ul id="contenedor-paleta" class="lista-paleta"></ul>
+      <ul id="contenedor-paleta" class="lista-paleta"></ul>
     </section>
 
-<!--COLORES BASE-->
 
+    <!-- COLORES BASE -->
 
     <section class="seccion-base">
-        <h2>Colores de soporte o acromáticos </h2>
-        <p class="descripcion-seccion">Blanco y Negro esenciales para contraste y lectura en identidad visual.</p>
-        <ul id="contenedor-base" class="lista-paleta-base"></ul>
+      <h2>Colores de soporte o acromáticos</h2>
+      <p class="descripcion-seccion">Blanco y Negro esenciales para contraste y lectura en identidad visual.</p>
+      <ul id="contenedor-base" class="lista-paleta-base"></ul>
     </section>
-</main>
+  </main>
 
 
-<!--PIE DE PÁGINA-->
-
-
-<footer class="pie-pagina">
+  <!-- PIE DE PÁGINA -->
+   
+  <footer class="pie-pagina">
     <p>Colorfly Studio | Herramienta de apoyo para equipos de branding - By Shellsy Franco</p>
-</footer>
+  </footer>
 
-
-    <script src="app.js"></script>
-
+  <script src="./js/app.js"></script>
 </body>
 </html>
