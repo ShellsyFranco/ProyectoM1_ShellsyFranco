@@ -25,12 +25,51 @@
             </select>
         </p>
 
+        <p class="campo">
+            <label for="formato-codigo">Formato de color</label>
+            <select id="formato-codigo">
+                <option value="hex">HEX</option>
+                <option value="rgb">RGB</option>
+                <option value="hsl">HSL</option>
+            </select>
+        </p>
 
+        <p class="campo">
+            <label for="regla-cromática">Regla Cromática</label>
+            <select id="regla-cromática">
+                <option value="monocromatica">Monocromática</option>
+                <option value="random">Random</option>
+                <option value="complementaria">Complementaria</option>
+                <option value="analoga">Análoga</option>
+            </select>
+        </p>
+
+        <button type="button" id="btn-generar" class="btn-principal">Generar</button>
+    </section>
+
+    <section class="zona-central">
+        <section id="imagen-fondo" class="contenedor-circulo">
+            <img src="img/imagen-fondo.jpg" alt="Imagen de fondo">
+
+            <p class="texto-circulo">Selecciona tus opciones y genera la paleta</p>
+        </section>
+
+        <ul id="contenedor-paleta" class="lista-paleta"></ul>
+    </section>
+
+    <section class="seccion-base">
+        <h2>Colores de soporte o acromáticos </h2>
+        <p class="descripcion-seccion">Blanco y Negro esenciales para contraste y lectura en identidad visual.</p>
+        <ul id="contenedor-base" class="lista-paleta-base"></ul>
+    </section>
 </main>
+
+<footer class="pie-pagina">
+    <p>Colorfly Studio | Herramienta de apoyo para equipos de branding - By Shellsy Franco</p>
+</footer>
+
+
     
-
-
-
 
 </body>
 </html>
